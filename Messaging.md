@@ -11,7 +11,7 @@ Currently we keep messages available on our server to download for 24 hours.
 
 **Group Chat**
 
-SafeSlinger currently only supports sending one message to any user at a time. A group chat feature is currently under development, let us know if you want to [contribute](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contribute).
+SafeSlinger currently only supports sending one message to any user at a time. A group chat feature is currently under development, let us know if you want to [contribute](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contributing).
 
 **Attachments**
 

@@ -4,7 +4,7 @@ Our goal is to tackle the most difficult problems facing usable secure messaging
 
 #Contributing
 
-* Can I help [contribute](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contribute) source code or translations to the project?
+* Can I help [contribute](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contributing) source code or translations to the project?
 
 #SafeSlinger Exchange Library
 

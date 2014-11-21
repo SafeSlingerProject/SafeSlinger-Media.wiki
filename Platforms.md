@@ -13,8 +13,8 @@ The SafeSlinger key exchange protocol has been used to provide usable secure key
 * Android 2.3+ on [Google Play](https://play.google.com/store/apps/details?id=edu.cmu.cylab.starslinger)
 * Android on F-Droid not available since Android push messaging requires Google Play Services.
 * iOS 6.0+ on [iTunes](https://itunes.apple.com/app/safeslinger/id493529867)
-* Windows Phone not yet implemented, [contributions welcome](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contribute).
-* Blackberry not yet implemented, [contributions welcome](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contribute).
+* Windows Phone not yet implemented, [contributions welcome](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contributing).
+* Blackberry not yet implemented, [contributions welcome](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contributing).
 
 **PGP/GPG E-Mail**
 

@@ -4,7 +4,7 @@ There are 2 ways that one of your contacts may not be using the key you have ver
 
 **Stolen Keys**
 
-If your passphrase-protected key has been discovered due to brute-force attack on a weak passphrase, or by malicious hardware and/or operating systems how can we secure past communications for these keys? Designs for a feature to protect against this are forthcoming, please let know if you'd like to [collaborate](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contribute).
+If your passphrase-protected key has been discovered due to brute-force attack on a weak passphrase, or by malicious hardware and/or operating systems how can we secure past communications for these keys? Designs for a feature to protect against this are forthcoming, please let know if you'd like to [collaborate](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Contributing).
 
 **Off-The-Record**
 
