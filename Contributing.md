@@ -1,5 +1,3 @@
-#Contributing
-
 **Support**
 
 You can reach us at <safeslingerapp@gmail.com> or by reporting any bugs on our issues forums below.

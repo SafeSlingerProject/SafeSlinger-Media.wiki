@@ -1,4 +1,3 @@
-#Man-In-The-Middle Security
 Our [research paper](http://sparrow.ece.cmu.edu/group/pub/farb_safeslinger_mobicom2013.pdf), presented at MobiCom '13, provides a technical analysis of SafeSlinger's key exchange properties. Some highlights from our paper are outlined here. All exchanged data is encrypted using AES in CBC mode with PKCS#7 padding. Identity data integrity is achieved through verification of the initial commitment, hence, no additional Message Authentication Code (MAC) is needed. We use SHA-3 since previous hash algorithms, such as MD5 and SHA-1, have been successfully attacked in either theoretical or practical aspects. For clarity we separate our protocol into its multi-commitment tree setup and two rounds of verification. 
 
 **Multi-Commitment Generation** 

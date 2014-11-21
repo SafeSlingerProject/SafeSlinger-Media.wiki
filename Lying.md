@@ -1,4 +1,3 @@
-#Lying
 There are 2 ways that one of your contacts may not be using the key you have verified: [willingly](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Lying) and [against their will](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Perfect-Forward-Secrecy). When your contact allows their key to be used by someone else willingly, this is called lying.
 
 **Identity Lie of Omission**

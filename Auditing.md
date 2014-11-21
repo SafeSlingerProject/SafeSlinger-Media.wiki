@@ -1,5 +1,3 @@
-#Auditing
-
 All client and server code for SafeSlinger Messenger and the SafeSlinger Exchange library are available [here](http://github.com/safeslingerproject) for review and auditing by anyone. 
 
 **Backdoors**

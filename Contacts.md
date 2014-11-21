@@ -1,4 +1,3 @@
-#Contacts
 Contacts are simultaneously and securely exchanged and verified in the SafeSlinger Messenger. For detailed information on how we securely verify contacts see our [exchange protocol design](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Design).
 
 **Inviting Contacts**

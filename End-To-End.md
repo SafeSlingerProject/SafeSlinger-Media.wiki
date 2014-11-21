@@ -1,4 +1,3 @@
-#End-To-End Security
 While we use SSL in all of our client-server transit communications, all messages are truly encrypted end-to-end.
 
 **Message Secrecy and Authenticity**

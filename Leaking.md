@@ -1,5 +1,3 @@
-#Privacy Leaking
-
 SafeSlinger Exchange and Messenger are designed your privacy in mind. We have designed a number of features that differentiate us from other messaging systems to prevent inadvertent privacy leaks.
 
 **Voice Recognition**

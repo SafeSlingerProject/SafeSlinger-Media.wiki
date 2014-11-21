@@ -1,4 +1,3 @@
-# Accounts
 SafeSlinger Messenger keeps your account information locally on your device and does not store any of it on its servers. Account information includes: your encryption key pair, your signing key pair, push registration id, and choices made on the Settings menu. All of your key pairs are protected using password-based encryption using your passphrase and a random salt.
 
 **Account Generation**

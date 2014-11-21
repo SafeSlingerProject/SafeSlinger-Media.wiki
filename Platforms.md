@@ -1,4 +1,3 @@
-#Platforms
 The SafeSlinger key exchange protocol has been used to provide usable secure key exchange and verification for the SafeSlinger Messenger application, as well as other secure e-mail and messenger systems listed here. 
 
 **SafeSlinger Exchange Developer Demo**

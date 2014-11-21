@@ -1,4 +1,3 @@
-#Messaging
 For detailed information on our end-to-end security see our [messaging encryption scheme](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/End-To_End) and how we [manage keys](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Accounts).
 
 **Sending Messages**

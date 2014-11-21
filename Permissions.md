@@ -1,5 +1,3 @@
-#Permissions
-
 **Camera**
 
 The camera is used to allow you to take a photograph and attach it to your message. All attachments, including camera images are encrypted before sending.
