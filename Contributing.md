@@ -13,7 +13,7 @@ We use GitHub as our source code hosting service. Please fork us on GitHub and f
 
 * [Android integration build](https://github.com/SafeSlingerProject/exchange-android)
 * [python integration build](https://github.com/SafeSlingerProject/exchange-python-web)
-* [Windows Phone integration build](https://github.com/SafeSlingerProject/exchange-windows-phone), contributions especially welcome!
+* [JavaScript integration build](https://github.com/SafeSlingerProject/exchange-javascript)
 
 **Translations**
 
@@ -27,4 +27,5 @@ We love getting feature request and bug reports for any part of SafeSlinger. Ple
 * [Android issues](https://github.com/SafeSlingerProject/SafeSlinger-Android/issues/new)
 * [iOS issues](https://github.com/SafeSlingerProject/SafeSlinger-iOS/issues/new)
 * [Python issues](https://github.com/SafeSlingerProject/exchange-python-web/issues/new)
+* [JavaScript issues](https://github.com/SafeSlingerProject/exchange-javascript/issues/new)
 * [Server issues](https://github.com/SafeSlingerProject/SafeSlinger-AppEngine/issues/new)
