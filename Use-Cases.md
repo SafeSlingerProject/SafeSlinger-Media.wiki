@@ -26,6 +26,7 @@ Who needs to authenticate digital key owners?
 - Knowledge which accounts are physically verified out of band.
 - Physically verified accounts can unlock additional security bonuses like secure introductions or forwarding trust.
 - Bonuses could be used to encourage end to end verification.
+- Allows provider to free up auditing and validation resources.
 - [More Benefits!](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Design)
 
 

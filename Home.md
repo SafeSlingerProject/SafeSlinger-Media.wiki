@@ -8,6 +8,7 @@ Our goal is to tackle the most difficult problems facing usable secure messaging
 
 #SafeSlinger Exchange Library
 
+* Which [users](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Use-Cases) does this help?
 * What are the [advantages](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Design) of your secure key exchange design over others?
 * Where has the SafeSlinger Exchange protocol been [implemented](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Platforms)?
 
