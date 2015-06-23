@@ -1,6 +1,6 @@
 #SafeSlinger Exchange Protocol v1.8 for App Engine
 
-This specification details the messages used in the SafeSlinger Exchange protocol, specifically to run the protocol using the demo server implementation on [App Engine](https://github.com/SafeSlingerProject/SafeSlinger-AppEngine). We have outlined a more [abstract list of messages](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Exchange-Protocol-App-Engine) to model protocol communication over other modes of transportation if you need. All messages are sent in a HTTPS POST request body, and received in the same HTTPS POST response body.
+This specification details the messages used in the SafeSlinger Exchange protocol, specifically to run the protocol using the demo server implementation on [App Engine](https://github.com/SafeSlingerProject/SafeSlinger-AppEngine). We have outlined a more [abstract list of messages](https://github.com/SafeSlingerProject/SafeSlinger-Media/wiki/Exchange-Protocol-Messages) to model protocol communication over other modes of transportation if you need. All messages are sent in a HTTPS POST request body, and received in the same HTTPS POST response body.
 
 **Terms**
 
